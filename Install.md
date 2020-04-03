@@ -51,10 +51,6 @@ $ pip3 install --user dist/abics-*.whl
 $ pip3 install --user --no-deps --force-reinstall dist/abics-*.whl 
 ```
 
-``` bash
-$ export PYTHONPATH=$Path_To_abics:$PYTHONPATH
-```
-
 ## Without `pip`
 
 ``` bash
