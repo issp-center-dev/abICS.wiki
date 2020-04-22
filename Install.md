@@ -1,3 +1,14 @@
+# Before installing abICS
+
+Please make sure that Cython and one of the MPI implementation (e.g., Open MPI) before installing abICS.
+
+``` bash
+$ pip3 install cython
+
+# in the case of using homebrew on macOS, for example
+$ brew install open-mpi
+```
+
 # Install registered abICS
 
 The following command
@@ -15,7 +26,7 @@ the following command
 $ pip3 install --user abics
 ```
 
-installs files into your home directory, `~/.local` .
+installs files into your home directory, `~/.local`.
 
 # Install from local source files
 ## download
