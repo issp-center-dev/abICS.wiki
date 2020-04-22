@@ -1,6 +1,6 @@
 # Before installing abICS
 
-Please make sure that Cython and one of the MPI implementation (e.g., Open MPI) before installing abICS.
+Please make sure that Cython and one of the MPI implementation (e.g., Open MPI) are installed before installing abICS.
 
 ``` bash
 $ pip3 install cython
